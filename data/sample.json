@@ -1,0 +1,3135 @@
+{
+  "asOf": "2026-11-30",
+  "currency": "USD",
+  "lateAfter": "09:15",
+  "companies": [
+    {
+      "id": "lark",
+      "name": "Larkspur Living"
+    },
+    {
+      "id": "fen",
+      "name": "Fennick Tiles"
+    }
+  ],
+  "branches": [
+    {
+      "id": "riverside",
+      "companyId": "lark",
+      "name": "Riverside"
+    },
+    {
+      "id": "oldtown",
+      "companyId": "lark",
+      "name": "Old Town"
+    },
+    {
+      "id": "harbour",
+      "companyId": "lark",
+      "name": "Harbourfront"
+    },
+    {
+      "id": "northgate",
+      "companyId": "fen",
+      "name": "Northgate"
+    },
+    {
+      "id": "westfield",
+      "companyId": "fen",
+      "name": "Westfield"
+    }
+  ],
+  "staff": [
+    {
+      "id": "s01",
+      "name": "Maya Haddad",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "department": "Admin",
+      "title": "Group Director",
+      "active": true
+    },
+    {
+      "id": "s02",
+      "name": "Omar Fischer",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "department": "Admin",
+      "title": "General Manager",
+      "active": true
+    },
+    {
+      "id": "s03",
+      "name": "Lena Patel",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "department": "Admin",
+      "title": "Branch Lead",
+      "active": true
+    },
+    {
+      "id": "s04",
+      "name": "Sam Novak",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "department": "Admin",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s05",
+      "name": "Priya Silva",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "department": "Admin",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s06",
+      "name": "Daniel Okafor",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "department": "Warehouse",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s07",
+      "name": "Aisha Lind",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "department": "Sales",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s08",
+      "name": "Tom Moreau",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "department": "Design",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s09",
+      "name": "Sofia Rahman",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "department": "Warehouse",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s10",
+      "name": "Ravi Costa",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "department": "Design",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s11",
+      "name": "Hana Weber",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "department": "Sales",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s12",
+      "name": "Lucas Kaur",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "department": "Admin",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s13",
+      "name": "Nadia Brennan",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "department": "Design",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s14",
+      "name": "Ethan Aziz",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "department": "Admin",
+      "title": "Associate",
+      "active": false
+    },
+    {
+      "id": "s15",
+      "name": "Zara Rossi",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "department": "Admin",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s16",
+      "name": "Leo Tanaka",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "department": "Admin",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s17",
+      "name": "Mei Haddad",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "department": "Design",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s18",
+      "name": "Yusuf Fischer",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "department": "Sales",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s19",
+      "name": "Clara Patel",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "department": "Warehouse",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s20",
+      "name": "Arjun Novak",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "department": "Design",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s21",
+      "name": "Ines Silva",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "department": "Sales",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s22",
+      "name": "Noah Okafor",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "department": "Warehouse",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s23",
+      "name": "Layla Lind",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "department": "Warehouse",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s24",
+      "name": "Felix Moreau",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "department": "Admin",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s25",
+      "name": "Rosa Rahman",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "department": "Admin",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s26",
+      "name": "Karim Costa",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "department": "Admin",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s27",
+      "name": "Elena Weber",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "department": "Admin",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s28",
+      "name": "Ben Kaur",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "department": "Sales",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s29",
+      "name": "Amira Brennan",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "department": "Sales",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s30",
+      "name": "Jonas Aziz",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "department": "Admin",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s31",
+      "name": "Tara Rossi",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "department": "Design",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s32",
+      "name": "Victor Tanaka",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "department": "Warehouse",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s33",
+      "name": "Noor Haddad",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "department": "Admin",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s34",
+      "name": "Isaac Fischer",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "department": "Warehouse",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s35",
+      "name": "Lina Patel",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "department": "Design",
+      "title": "Associate",
+      "active": false
+    },
+    {
+      "id": "s36",
+      "name": "Marco Novak",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "department": "Admin",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s37",
+      "name": "Sara Silva",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "department": "Sales",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s38",
+      "name": "Hugo Okafor",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "department": "Sales",
+      "title": "Associate",
+      "active": true
+    },
+    {
+      "id": "s39",
+      "name": "Dina Lind",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "department": "Sales",
+      "title": "Associate",
+      "active": false
+    },
+    {
+      "id": "s40",
+      "name": "Adam Moreau",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "department": "Sales",
+      "title": "Associate",
+      "active": true
+    }
+  ],
+  "users": [
+    {
+      "username": "maya",
+      "staffId": "s01",
+      "role": "owner"
+    },
+    {
+      "username": "omar",
+      "staffId": "s02",
+      "role": "manager"
+    },
+    {
+      "username": "lena",
+      "staffId": "s03",
+      "role": "branch_lead"
+    },
+    {
+      "username": "sam",
+      "staffId": "s04",
+      "role": "staff"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "INV-0001",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Greyline Interiors",
+      "date": "2026-01-12",
+      "amount": 2919,
+      "paid": true
+    },
+    {
+      "id": "INV-0002",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s28",
+      "customer": "Oakmont Developments",
+      "date": "2026-01-01",
+      "amount": 3858,
+      "paid": true
+    },
+    {
+      "id": "INV-0003",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Brightwater Clinic",
+      "date": "2026-01-20",
+      "amount": 2790,
+      "paid": true
+    },
+    {
+      "id": "INV-0004",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s28",
+      "customer": "Cedar Homes",
+      "date": "2026-01-12",
+      "amount": 1402,
+      "paid": true
+    },
+    {
+      "id": "INV-0005",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s29",
+      "customer": "Brightwater Clinic",
+      "date": "2026-01-09",
+      "amount": 6921,
+      "paid": true
+    },
+    {
+      "id": "INV-0006",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Northwind Offices",
+      "date": "2026-01-27",
+      "amount": 3049,
+      "paid": true
+    },
+    {
+      "id": "INV-0007",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Oakmont Developments",
+      "date": "2026-01-24",
+      "amount": 3447,
+      "paid": true
+    },
+    {
+      "id": "INV-0008",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Blue Door Studio",
+      "date": "2026-01-25",
+      "amount": 1884,
+      "paid": true
+    },
+    {
+      "id": "INV-0009",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Halcyon Villas",
+      "date": "2026-01-26",
+      "amount": 1910,
+      "paid": true
+    },
+    {
+      "id": "INV-0010",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Oakmont Developments",
+      "date": "2026-01-03",
+      "amount": 2831,
+      "paid": true
+    },
+    {
+      "id": "INV-0011",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Northwind Offices",
+      "date": "2026-01-27",
+      "amount": 4697,
+      "paid": true
+    },
+    {
+      "id": "INV-0012",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s29",
+      "customer": "Arbor Builders",
+      "date": "2026-01-13",
+      "amount": 3816,
+      "paid": true
+    },
+    {
+      "id": "INV-0013",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Northwind Offices",
+      "date": "2026-01-10",
+      "amount": 4957,
+      "paid": true
+    },
+    {
+      "id": "INV-0014",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s38",
+      "customer": "Ferris & Lowe",
+      "date": "2026-01-09",
+      "amount": 3624,
+      "paid": true
+    },
+    {
+      "id": "INV-0015",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Northwind Offices",
+      "date": "2026-01-16",
+      "amount": 3907,
+      "paid": true
+    },
+    {
+      "id": "INV-0016",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s38",
+      "customer": "Cedar Homes",
+      "date": "2026-01-27",
+      "amount": 1099,
+      "paid": true
+    },
+    {
+      "id": "INV-0017",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Brightwater Clinic",
+      "date": "2026-01-13",
+      "amount": 1434,
+      "paid": true
+    },
+    {
+      "id": "INV-0018",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Cedar Homes",
+      "date": "2026-01-06",
+      "amount": 1908,
+      "paid": true
+    },
+    {
+      "id": "INV-0019",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Halcyon Villas",
+      "date": "2026-01-25",
+      "amount": 637,
+      "paid": true
+    },
+    {
+      "id": "INV-0020",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s38",
+      "customer": "Saltbox Cafe",
+      "date": "2026-01-09",
+      "amount": 2082,
+      "paid": true
+    },
+    {
+      "id": "INV-0021",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Greyline Interiors",
+      "date": "2026-01-21",
+      "amount": 3454,
+      "paid": true
+    },
+    {
+      "id": "INV-0022",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Greyline Interiors",
+      "date": "2026-01-23",
+      "amount": 4600,
+      "paid": true
+    },
+    {
+      "id": "INV-0023",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Saltbox Cafe",
+      "date": "2026-01-25",
+      "amount": 2918,
+      "paid": true
+    },
+    {
+      "id": "INV-0024",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s39",
+      "customer": "Greyline Interiors",
+      "date": "2026-02-25",
+      "amount": 749,
+      "paid": true
+    },
+    {
+      "id": "INV-0025",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Northwind Offices",
+      "date": "2026-02-14",
+      "amount": 3488,
+      "paid": true
+    },
+    {
+      "id": "INV-0026",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Brightwater Clinic",
+      "date": "2026-02-19",
+      "amount": 413,
+      "paid": true
+    },
+    {
+      "id": "INV-0027",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Cedar Homes",
+      "date": "2026-02-05",
+      "amount": 1089,
+      "paid": true
+    },
+    {
+      "id": "INV-0028",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s38",
+      "customer": "Halcyon Villas",
+      "date": "2026-02-03",
+      "amount": 1067,
+      "paid": true
+    },
+    {
+      "id": "INV-0029",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Ferris & Lowe",
+      "date": "2026-02-01",
+      "amount": 985,
+      "paid": true
+    },
+    {
+      "id": "INV-0030",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Greyline Interiors",
+      "date": "2026-02-11",
+      "amount": 3529,
+      "paid": true
+    },
+    {
+      "id": "INV-0031",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s39",
+      "customer": "Cedar Homes",
+      "date": "2026-02-19",
+      "amount": 3113,
+      "paid": false
+    },
+    {
+      "id": "INV-0032",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Arbor Builders",
+      "date": "2026-02-10",
+      "amount": 2744,
+      "paid": true
+    },
+    {
+      "id": "INV-0033",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Juniper Hotels",
+      "date": "2026-02-11",
+      "amount": 741,
+      "paid": true
+    },
+    {
+      "id": "INV-0034",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s38",
+      "customer": "Ferris & Lowe",
+      "date": "2026-02-05",
+      "amount": 3314,
+      "paid": true
+    },
+    {
+      "id": "INV-0035",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s39",
+      "customer": "Blue Door Studio",
+      "date": "2026-02-04",
+      "amount": 5020,
+      "paid": true
+    },
+    {
+      "id": "INV-0036",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s29",
+      "customer": "Saltbox Cafe",
+      "date": "2026-02-21",
+      "amount": 2424,
+      "paid": true
+    },
+    {
+      "id": "INV-0037",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Saltbox Cafe",
+      "date": "2026-02-02",
+      "amount": 855,
+      "paid": true
+    },
+    {
+      "id": "INV-0038",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Arbor Builders",
+      "date": "2026-02-06",
+      "amount": 3224,
+      "paid": true
+    },
+    {
+      "id": "INV-0039",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s29",
+      "customer": "Oakmont Developments",
+      "date": "2026-02-12",
+      "amount": 1990,
+      "paid": true
+    },
+    {
+      "id": "INV-0040",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Brightwater Clinic",
+      "date": "2026-02-19",
+      "amount": 3740,
+      "paid": true
+    },
+    {
+      "id": "INV-0041",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s39",
+      "customer": "Northwind Offices",
+      "date": "2026-02-25",
+      "amount": 5250,
+      "paid": true
+    },
+    {
+      "id": "INV-0042",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Kestrel Fitouts",
+      "date": "2026-02-26",
+      "amount": 3237,
+      "paid": true
+    },
+    {
+      "id": "INV-0043",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Brightwater Clinic",
+      "date": "2026-02-13",
+      "amount": 4739,
+      "paid": true
+    },
+    {
+      "id": "INV-0044",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Cedar Homes",
+      "date": "2026-02-18",
+      "amount": 4852,
+      "paid": true
+    },
+    {
+      "id": "INV-0045",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Juniper Hotels",
+      "date": "2026-02-03",
+      "amount": 4660,
+      "paid": true
+    },
+    {
+      "id": "INV-0046",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s29",
+      "customer": "Arbor Builders",
+      "date": "2026-02-19",
+      "amount": 4114,
+      "paid": true
+    },
+    {
+      "id": "INV-0047",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Halcyon Villas",
+      "date": "2026-02-17",
+      "amount": 3213,
+      "paid": true
+    },
+    {
+      "id": "INV-0048",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Kestrel Fitouts",
+      "date": "2026-02-27",
+      "amount": 1332,
+      "paid": true
+    },
+    {
+      "id": "INV-0049",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Greyline Interiors",
+      "date": "2026-02-04",
+      "amount": 6048,
+      "paid": true
+    },
+    {
+      "id": "INV-0050",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Juniper Hotels",
+      "date": "2026-03-16",
+      "amount": 4683,
+      "paid": true
+    },
+    {
+      "id": "INV-0051",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Cedar Homes",
+      "date": "2026-03-12",
+      "amount": 1750,
+      "paid": true
+    },
+    {
+      "id": "INV-0052",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Ferris & Lowe",
+      "date": "2026-03-21",
+      "amount": 3897,
+      "paid": true
+    },
+    {
+      "id": "INV-0053",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Ferris & Lowe",
+      "date": "2026-03-08",
+      "amount": 1473,
+      "paid": true
+    },
+    {
+      "id": "INV-0054",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Greyline Interiors",
+      "date": "2026-03-28",
+      "amount": 1495,
+      "paid": true
+    },
+    {
+      "id": "INV-0055",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Kestrel Fitouts",
+      "date": "2026-03-11",
+      "amount": 3085,
+      "paid": true
+    },
+    {
+      "id": "INV-0056",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Saltbox Cafe",
+      "date": "2026-03-04",
+      "amount": 3906,
+      "paid": false
+    },
+    {
+      "id": "INV-0057",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s39",
+      "customer": "Brightwater Clinic",
+      "date": "2026-03-04",
+      "amount": 1608,
+      "paid": true
+    },
+    {
+      "id": "INV-0058",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Northwind Offices",
+      "date": "2026-03-28",
+      "amount": 1894,
+      "paid": true
+    },
+    {
+      "id": "INV-0059",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Blue Door Studio",
+      "date": "2026-03-11",
+      "amount": 2428,
+      "paid": true
+    },
+    {
+      "id": "INV-0060",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s39",
+      "customer": "Juniper Hotels",
+      "date": "2026-03-02",
+      "amount": 4231,
+      "paid": true
+    },
+    {
+      "id": "INV-0061",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s38",
+      "customer": "Brightwater Clinic",
+      "date": "2026-03-10",
+      "amount": 3259,
+      "paid": true
+    },
+    {
+      "id": "INV-0062",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Oakmont Developments",
+      "date": "2026-03-26",
+      "amount": 4885,
+      "paid": true
+    },
+    {
+      "id": "INV-0063",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Juniper Hotels",
+      "date": "2026-03-02",
+      "amount": 1769,
+      "paid": true
+    },
+    {
+      "id": "INV-0064",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Ferris & Lowe",
+      "date": "2026-03-22",
+      "amount": 2513,
+      "paid": true
+    },
+    {
+      "id": "INV-0065",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s38",
+      "customer": "Greyline Interiors",
+      "date": "2026-03-25",
+      "amount": 366,
+      "paid": true
+    },
+    {
+      "id": "INV-0066",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s38",
+      "customer": "Oakmont Developments",
+      "date": "2026-03-09",
+      "amount": 4464,
+      "paid": true
+    },
+    {
+      "id": "INV-0067",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s28",
+      "customer": "Halcyon Villas",
+      "date": "2026-03-01",
+      "amount": 3332,
+      "paid": true
+    },
+    {
+      "id": "INV-0068",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s38",
+      "customer": "Greyline Interiors",
+      "date": "2026-04-25",
+      "amount": 854,
+      "paid": true
+    },
+    {
+      "id": "INV-0069",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s39",
+      "customer": "Kestrel Fitouts",
+      "date": "2026-04-09",
+      "amount": 976,
+      "paid": true
+    },
+    {
+      "id": "INV-0070",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s39",
+      "customer": "Greyline Interiors",
+      "date": "2026-04-19",
+      "amount": 1039,
+      "paid": true
+    },
+    {
+      "id": "INV-0071",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Halcyon Villas",
+      "date": "2026-04-26",
+      "amount": 6760,
+      "paid": true
+    },
+    {
+      "id": "INV-0072",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Northwind Offices",
+      "date": "2026-04-10",
+      "amount": 809,
+      "paid": true
+    },
+    {
+      "id": "INV-0073",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Ferris & Lowe",
+      "date": "2026-04-12",
+      "amount": 757,
+      "paid": true
+    },
+    {
+      "id": "INV-0074",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Saltbox Cafe",
+      "date": "2026-04-28",
+      "amount": 4317,
+      "paid": true
+    },
+    {
+      "id": "INV-0075",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s29",
+      "customer": "Kestrel Fitouts",
+      "date": "2026-04-06",
+      "amount": 1518,
+      "paid": true
+    },
+    {
+      "id": "INV-0076",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s28",
+      "customer": "Kestrel Fitouts",
+      "date": "2026-04-09",
+      "amount": 4700,
+      "paid": true
+    },
+    {
+      "id": "INV-0077",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Ferris & Lowe",
+      "date": "2026-04-13",
+      "amount": 2762,
+      "paid": true
+    },
+    {
+      "id": "INV-0078",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Oakmont Developments",
+      "date": "2026-04-13",
+      "amount": 651,
+      "paid": true
+    },
+    {
+      "id": "INV-0079",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Juniper Hotels",
+      "date": "2026-04-06",
+      "amount": 1969,
+      "paid": true
+    },
+    {
+      "id": "INV-0080",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Cedar Homes",
+      "date": "2026-04-06",
+      "amount": 4265,
+      "paid": true
+    },
+    {
+      "id": "INV-0081",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Oakmont Developments",
+      "date": "2026-04-12",
+      "amount": 5931,
+      "paid": true
+    },
+    {
+      "id": "INV-0082",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s38",
+      "customer": "Brightwater Clinic",
+      "date": "2026-04-08",
+      "amount": 4591,
+      "paid": true
+    },
+    {
+      "id": "INV-0083",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s29",
+      "customer": "Ferris & Lowe",
+      "date": "2026-04-19",
+      "amount": 3911,
+      "paid": true
+    },
+    {
+      "id": "INV-0084",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s39",
+      "customer": "Arbor Builders",
+      "date": "2026-04-24",
+      "amount": 2231,
+      "paid": true
+    },
+    {
+      "id": "INV-0085",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Arbor Builders",
+      "date": "2026-04-26",
+      "amount": 4658,
+      "paid": true
+    },
+    {
+      "id": "INV-0086",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Halcyon Villas",
+      "date": "2026-04-13",
+      "amount": 1233,
+      "paid": true
+    },
+    {
+      "id": "INV-0087",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s38",
+      "customer": "Arbor Builders",
+      "date": "2026-04-20",
+      "amount": 480,
+      "paid": true
+    },
+    {
+      "id": "INV-0088",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Kestrel Fitouts",
+      "date": "2026-04-22",
+      "amount": 2937,
+      "paid": true
+    },
+    {
+      "id": "INV-0089",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s29",
+      "customer": "Cedar Homes",
+      "date": "2026-04-10",
+      "amount": 6353,
+      "paid": true
+    },
+    {
+      "id": "INV-0090",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s38",
+      "customer": "Saltbox Cafe",
+      "date": "2026-04-22",
+      "amount": 4150,
+      "paid": true
+    },
+    {
+      "id": "INV-0091",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s29",
+      "customer": "Brightwater Clinic",
+      "date": "2026-04-20",
+      "amount": 4707,
+      "paid": true
+    },
+    {
+      "id": "INV-0092",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s38",
+      "customer": "Arbor Builders",
+      "date": "2026-05-26",
+      "amount": 4237,
+      "paid": true
+    },
+    {
+      "id": "INV-0093",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Kestrel Fitouts",
+      "date": "2026-05-27",
+      "amount": 2898,
+      "paid": true
+    },
+    {
+      "id": "INV-0094",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Northwind Offices",
+      "date": "2026-05-27",
+      "amount": 1834,
+      "paid": false
+    },
+    {
+      "id": "INV-0095",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Kestrel Fitouts",
+      "date": "2026-05-24",
+      "amount": 2250,
+      "paid": true
+    },
+    {
+      "id": "INV-0096",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Oakmont Developments",
+      "date": "2026-05-13",
+      "amount": 1500,
+      "paid": true
+    },
+    {
+      "id": "INV-0097",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Blue Door Studio",
+      "date": "2026-05-13",
+      "amount": 1321,
+      "paid": true
+    },
+    {
+      "id": "INV-0098",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Saltbox Cafe",
+      "date": "2026-05-18",
+      "amount": 4453,
+      "paid": true
+    },
+    {
+      "id": "INV-0099",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Brightwater Clinic",
+      "date": "2026-05-05",
+      "amount": 3485,
+      "paid": true
+    },
+    {
+      "id": "INV-0100",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s29",
+      "customer": "Northwind Offices",
+      "date": "2026-05-15",
+      "amount": 4190,
+      "paid": true
+    },
+    {
+      "id": "INV-0101",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Oakmont Developments",
+      "date": "2026-05-18",
+      "amount": 3708,
+      "paid": true
+    },
+    {
+      "id": "INV-0102",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Juniper Hotels",
+      "date": "2026-05-21",
+      "amount": 2549,
+      "paid": true
+    },
+    {
+      "id": "INV-0103",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s28",
+      "customer": "Blue Door Studio",
+      "date": "2026-05-03",
+      "amount": 2445,
+      "paid": true
+    },
+    {
+      "id": "INV-0104",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s38",
+      "customer": "Kestrel Fitouts",
+      "date": "2026-05-26",
+      "amount": 2470,
+      "paid": false
+    },
+    {
+      "id": "INV-0105",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s38",
+      "customer": "Greyline Interiors",
+      "date": "2026-05-16",
+      "amount": 1600,
+      "paid": true
+    },
+    {
+      "id": "INV-0106",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Greyline Interiors",
+      "date": "2026-05-15",
+      "amount": 4552,
+      "paid": true
+    },
+    {
+      "id": "INV-0107",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Saltbox Cafe",
+      "date": "2026-05-17",
+      "amount": 3784,
+      "paid": true
+    },
+    {
+      "id": "INV-0108",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Halcyon Villas",
+      "date": "2026-05-28",
+      "amount": 967,
+      "paid": true
+    },
+    {
+      "id": "INV-0109",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s39",
+      "customer": "Greyline Interiors",
+      "date": "2026-05-19",
+      "amount": 836,
+      "paid": true
+    },
+    {
+      "id": "INV-0110",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s29",
+      "customer": "Oakmont Developments",
+      "date": "2026-05-15",
+      "amount": 6286,
+      "paid": true
+    },
+    {
+      "id": "INV-0111",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s29",
+      "customer": "Brightwater Clinic",
+      "date": "2026-05-01",
+      "amount": 4689,
+      "paid": true
+    },
+    {
+      "id": "INV-0112",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s39",
+      "customer": "Ferris & Lowe",
+      "date": "2026-05-07",
+      "amount": 5806,
+      "paid": true
+    },
+    {
+      "id": "INV-0113",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Cedar Homes",
+      "date": "2026-05-20",
+      "amount": 4793,
+      "paid": false
+    },
+    {
+      "id": "INV-0114",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Northwind Offices",
+      "date": "2026-05-01",
+      "amount": 564,
+      "paid": false
+    },
+    {
+      "id": "INV-0115",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Blue Door Studio",
+      "date": "2026-05-16",
+      "amount": 1783,
+      "paid": true
+    },
+    {
+      "id": "INV-0116",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Brightwater Clinic",
+      "date": "2026-05-21",
+      "amount": 3487,
+      "paid": true
+    },
+    {
+      "id": "INV-0117",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Blue Door Studio",
+      "date": "2026-06-21",
+      "amount": 2612,
+      "paid": true
+    },
+    {
+      "id": "INV-0118",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Northwind Offices",
+      "date": "2026-06-04",
+      "amount": 682,
+      "paid": true
+    },
+    {
+      "id": "INV-0119",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Saltbox Cafe",
+      "date": "2026-06-24",
+      "amount": 1866,
+      "paid": true
+    },
+    {
+      "id": "INV-0120",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Halcyon Villas",
+      "date": "2026-06-28",
+      "amount": 1323,
+      "paid": true
+    },
+    {
+      "id": "INV-0121",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s28",
+      "customer": "Oakmont Developments",
+      "date": "2026-06-01",
+      "amount": 3636,
+      "paid": true
+    },
+    {
+      "id": "INV-0122",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s38",
+      "customer": "Oakmont Developments",
+      "date": "2026-06-08",
+      "amount": 3091,
+      "paid": true
+    },
+    {
+      "id": "INV-0123",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s28",
+      "customer": "Arbor Builders",
+      "date": "2026-06-03",
+      "amount": 2151,
+      "paid": true
+    },
+    {
+      "id": "INV-0124",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Oakmont Developments",
+      "date": "2026-06-10",
+      "amount": 6686,
+      "paid": true
+    },
+    {
+      "id": "INV-0125",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Arbor Builders",
+      "date": "2026-06-10",
+      "amount": 4836,
+      "paid": true
+    },
+    {
+      "id": "INV-0126",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Northwind Offices",
+      "date": "2026-06-22",
+      "amount": 2604,
+      "paid": true
+    },
+    {
+      "id": "INV-0127",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Blue Door Studio",
+      "date": "2026-06-22",
+      "amount": 4450,
+      "paid": true
+    },
+    {
+      "id": "INV-0128",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Saltbox Cafe",
+      "date": "2026-06-12",
+      "amount": 2782,
+      "paid": true
+    },
+    {
+      "id": "INV-0129",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Arbor Builders",
+      "date": "2026-06-26",
+      "amount": 561,
+      "paid": true
+    },
+    {
+      "id": "INV-0130",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s29",
+      "customer": "Cedar Homes",
+      "date": "2026-06-11",
+      "amount": 4479,
+      "paid": true
+    },
+    {
+      "id": "INV-0131",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Brightwater Clinic",
+      "date": "2026-06-09",
+      "amount": 2145,
+      "paid": true
+    },
+    {
+      "id": "INV-0132",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s39",
+      "customer": "Juniper Hotels",
+      "date": "2026-06-15",
+      "amount": 5231,
+      "paid": true
+    },
+    {
+      "id": "INV-0133",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s39",
+      "customer": "Greyline Interiors",
+      "date": "2026-06-06",
+      "amount": 3091,
+      "paid": false
+    },
+    {
+      "id": "INV-0134",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Cedar Homes",
+      "date": "2026-06-14",
+      "amount": 4980,
+      "paid": true
+    },
+    {
+      "id": "INV-0135",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Halcyon Villas",
+      "date": "2026-06-25",
+      "amount": 3983,
+      "paid": true
+    },
+    {
+      "id": "INV-0136",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Brightwater Clinic",
+      "date": "2026-06-24",
+      "amount": 1000,
+      "paid": true
+    },
+    {
+      "id": "INV-0137",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Halcyon Villas",
+      "date": "2026-06-25",
+      "amount": 564,
+      "paid": true
+    },
+    {
+      "id": "INV-0138",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Brightwater Clinic",
+      "date": "2026-06-09",
+      "amount": 5670,
+      "paid": true
+    },
+    {
+      "id": "INV-0139",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Saltbox Cafe",
+      "date": "2026-07-19",
+      "amount": 3706,
+      "paid": true
+    },
+    {
+      "id": "INV-0140",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Juniper Hotels",
+      "date": "2026-07-17",
+      "amount": 4114,
+      "paid": true
+    },
+    {
+      "id": "INV-0141",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s39",
+      "customer": "Arbor Builders",
+      "date": "2026-07-09",
+      "amount": 1581,
+      "paid": true
+    },
+    {
+      "id": "INV-0142",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s39",
+      "customer": "Arbor Builders",
+      "date": "2026-07-20",
+      "amount": 3740,
+      "paid": false
+    },
+    {
+      "id": "INV-0143",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s28",
+      "customer": "Kestrel Fitouts",
+      "date": "2026-07-23",
+      "amount": 758,
+      "paid": true
+    },
+    {
+      "id": "INV-0144",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Cedar Homes",
+      "date": "2026-07-19",
+      "amount": 2312,
+      "paid": true
+    },
+    {
+      "id": "INV-0145",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Blue Door Studio",
+      "date": "2026-07-01",
+      "amount": 5294,
+      "paid": true
+    },
+    {
+      "id": "INV-0146",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Kestrel Fitouts",
+      "date": "2026-07-22",
+      "amount": 4107,
+      "paid": true
+    },
+    {
+      "id": "INV-0147",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Brightwater Clinic",
+      "date": "2026-07-14",
+      "amount": 3882,
+      "paid": true
+    },
+    {
+      "id": "INV-0148",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Blue Door Studio",
+      "date": "2026-07-27",
+      "amount": 4850,
+      "paid": true
+    },
+    {
+      "id": "INV-0149",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Greyline Interiors",
+      "date": "2026-07-27",
+      "amount": 4847,
+      "paid": true
+    },
+    {
+      "id": "INV-0150",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Kestrel Fitouts",
+      "date": "2026-07-22",
+      "amount": 3125,
+      "paid": true
+    },
+    {
+      "id": "INV-0151",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s28",
+      "customer": "Ferris & Lowe",
+      "date": "2026-07-05",
+      "amount": 2619,
+      "paid": true
+    },
+    {
+      "id": "INV-0152",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s39",
+      "customer": "Northwind Offices",
+      "date": "2026-07-25",
+      "amount": 4065,
+      "paid": true
+    },
+    {
+      "id": "INV-0153",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Saltbox Cafe",
+      "date": "2026-07-27",
+      "amount": 5854,
+      "paid": true
+    },
+    {
+      "id": "INV-0154",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s39",
+      "customer": "Brightwater Clinic",
+      "date": "2026-07-19",
+      "amount": 6929,
+      "paid": true
+    },
+    {
+      "id": "INV-0155",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s39",
+      "customer": "Greyline Interiors",
+      "date": "2026-07-15",
+      "amount": 1112,
+      "paid": true
+    },
+    {
+      "id": "INV-0156",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Arbor Builders",
+      "date": "2026-07-20",
+      "amount": 2298,
+      "paid": true
+    },
+    {
+      "id": "INV-0157",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Brightwater Clinic",
+      "date": "2026-07-18",
+      "amount": 1636,
+      "paid": true
+    },
+    {
+      "id": "INV-0158",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Juniper Hotels",
+      "date": "2026-07-09",
+      "amount": 1330,
+      "paid": true
+    },
+    {
+      "id": "INV-0159",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Saltbox Cafe",
+      "date": "2026-07-01",
+      "amount": 1591,
+      "paid": true
+    },
+    {
+      "id": "INV-0160",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Blue Door Studio",
+      "date": "2026-07-04",
+      "amount": 864,
+      "paid": true
+    },
+    {
+      "id": "INV-0161",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Juniper Hotels",
+      "date": "2026-07-12",
+      "amount": 1265,
+      "paid": true
+    },
+    {
+      "id": "INV-0162",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s28",
+      "customer": "Cedar Homes",
+      "date": "2026-07-11",
+      "amount": 921,
+      "paid": true
+    },
+    {
+      "id": "INV-0163",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Blue Door Studio",
+      "date": "2026-07-03",
+      "amount": 2459,
+      "paid": true
+    },
+    {
+      "id": "INV-0164",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Juniper Hotels",
+      "date": "2026-07-18",
+      "amount": 650,
+      "paid": true
+    },
+    {
+      "id": "INV-0165",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Northwind Offices",
+      "date": "2026-07-10",
+      "amount": 527,
+      "paid": true
+    },
+    {
+      "id": "INV-0166",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Blue Door Studio",
+      "date": "2026-08-25",
+      "amount": 2922,
+      "paid": true
+    },
+    {
+      "id": "INV-0167",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Ferris & Lowe",
+      "date": "2026-08-19",
+      "amount": 704,
+      "paid": true
+    },
+    {
+      "id": "INV-0168",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Brightwater Clinic",
+      "date": "2026-08-21",
+      "amount": 706,
+      "paid": true
+    },
+    {
+      "id": "INV-0169",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Oakmont Developments",
+      "date": "2026-08-15",
+      "amount": 701,
+      "paid": true
+    },
+    {
+      "id": "INV-0170",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Ferris & Lowe",
+      "date": "2026-08-01",
+      "amount": 3883,
+      "paid": true
+    },
+    {
+      "id": "INV-0171",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Arbor Builders",
+      "date": "2026-08-05",
+      "amount": 1338,
+      "paid": true
+    },
+    {
+      "id": "INV-0172",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Arbor Builders",
+      "date": "2026-08-23",
+      "amount": 2566,
+      "paid": true
+    },
+    {
+      "id": "INV-0173",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Kestrel Fitouts",
+      "date": "2026-08-28",
+      "amount": 964,
+      "paid": true
+    },
+    {
+      "id": "INV-0174",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Brightwater Clinic",
+      "date": "2026-08-08",
+      "amount": 2738,
+      "paid": true
+    },
+    {
+      "id": "INV-0175",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s39",
+      "customer": "Greyline Interiors",
+      "date": "2026-08-22",
+      "amount": 2267,
+      "paid": true
+    },
+    {
+      "id": "INV-0176",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s29",
+      "customer": "Brightwater Clinic",
+      "date": "2026-08-02",
+      "amount": 6774,
+      "paid": false
+    },
+    {
+      "id": "INV-0177",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Cedar Homes",
+      "date": "2026-08-16",
+      "amount": 573,
+      "paid": true
+    },
+    {
+      "id": "INV-0178",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Brightwater Clinic",
+      "date": "2026-08-08",
+      "amount": 2999,
+      "paid": true
+    },
+    {
+      "id": "INV-0179",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s29",
+      "customer": "Juniper Hotels",
+      "date": "2026-08-08",
+      "amount": 4309,
+      "paid": true
+    },
+    {
+      "id": "INV-0180",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s28",
+      "customer": "Arbor Builders",
+      "date": "2026-08-15",
+      "amount": 1555,
+      "paid": true
+    },
+    {
+      "id": "INV-0181",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Saltbox Cafe",
+      "date": "2026-08-18",
+      "amount": 2259,
+      "paid": true
+    },
+    {
+      "id": "INV-0182",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Arbor Builders",
+      "date": "2026-08-02",
+      "amount": 3728,
+      "paid": true
+    },
+    {
+      "id": "INV-0183",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s29",
+      "customer": "Arbor Builders",
+      "date": "2026-08-02",
+      "amount": 6607,
+      "paid": true
+    },
+    {
+      "id": "INV-0184",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Halcyon Villas",
+      "date": "2026-08-28",
+      "amount": 3800,
+      "paid": true
+    },
+    {
+      "id": "INV-0185",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Northwind Offices",
+      "date": "2026-08-04",
+      "amount": 725,
+      "paid": true
+    },
+    {
+      "id": "INV-0186",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Halcyon Villas",
+      "date": "2026-09-28",
+      "amount": 661,
+      "paid": true
+    },
+    {
+      "id": "INV-0187",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s29",
+      "customer": "Northwind Offices",
+      "date": "2026-09-20",
+      "amount": 5123,
+      "paid": false
+    },
+    {
+      "id": "INV-0188",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s28",
+      "customer": "Cedar Homes",
+      "date": "2026-09-04",
+      "amount": 2810,
+      "paid": false
+    },
+    {
+      "id": "INV-0189",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Blue Door Studio",
+      "date": "2026-09-05",
+      "amount": 3036,
+      "paid": true
+    },
+    {
+      "id": "INV-0190",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Oakmont Developments",
+      "date": "2026-09-14",
+      "amount": 6939,
+      "paid": false
+    },
+    {
+      "id": "INV-0191",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s39",
+      "customer": "Brightwater Clinic",
+      "date": "2026-09-28",
+      "amount": 4447,
+      "paid": false
+    },
+    {
+      "id": "INV-0192",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Brightwater Clinic",
+      "date": "2026-09-12",
+      "amount": 642,
+      "paid": false
+    },
+    {
+      "id": "INV-0193",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Greyline Interiors",
+      "date": "2026-09-18",
+      "amount": 2811,
+      "paid": true
+    },
+    {
+      "id": "INV-0194",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Arbor Builders",
+      "date": "2026-09-22",
+      "amount": 2457,
+      "paid": false
+    },
+    {
+      "id": "INV-0195",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s28",
+      "customer": "Oakmont Developments",
+      "date": "2026-09-22",
+      "amount": 2331,
+      "paid": true
+    },
+    {
+      "id": "INV-0196",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s38",
+      "customer": "Northwind Offices",
+      "date": "2026-09-02",
+      "amount": 4733,
+      "paid": false
+    },
+    {
+      "id": "INV-0197",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Northwind Offices",
+      "date": "2026-09-26",
+      "amount": 971,
+      "paid": true
+    },
+    {
+      "id": "INV-0198",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Halcyon Villas",
+      "date": "2026-09-14",
+      "amount": 3232,
+      "paid": false
+    },
+    {
+      "id": "INV-0199",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Blue Door Studio",
+      "date": "2026-09-10",
+      "amount": 3681,
+      "paid": true
+    },
+    {
+      "id": "INV-0200",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s38",
+      "customer": "Oakmont Developments",
+      "date": "2026-09-15",
+      "amount": 4056,
+      "paid": true
+    },
+    {
+      "id": "INV-0201",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s28",
+      "customer": "Ferris & Lowe",
+      "date": "2026-09-02",
+      "amount": 1661,
+      "paid": false
+    },
+    {
+      "id": "INV-0202",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s39",
+      "customer": "Cedar Homes",
+      "date": "2026-09-23",
+      "amount": 4047,
+      "paid": false
+    },
+    {
+      "id": "INV-0203",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Brightwater Clinic",
+      "date": "2026-09-04",
+      "amount": 1245,
+      "paid": false
+    },
+    {
+      "id": "INV-0204",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s28",
+      "customer": "Halcyon Villas",
+      "date": "2026-09-18",
+      "amount": 1263,
+      "paid": false
+    },
+    {
+      "id": "INV-0205",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Cedar Homes",
+      "date": "2026-09-15",
+      "amount": 2866,
+      "paid": true
+    },
+    {
+      "id": "INV-0206",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s28",
+      "customer": "Brightwater Clinic",
+      "date": "2026-09-21",
+      "amount": 1606,
+      "paid": false
+    },
+    {
+      "id": "INV-0207",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s29",
+      "customer": "Kestrel Fitouts",
+      "date": "2026-10-23",
+      "amount": 2649,
+      "paid": false
+    },
+    {
+      "id": "INV-0208",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Greyline Interiors",
+      "date": "2026-10-19",
+      "amount": 631,
+      "paid": false
+    },
+    {
+      "id": "INV-0209",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Cedar Homes",
+      "date": "2026-10-21",
+      "amount": 3502,
+      "paid": true
+    },
+    {
+      "id": "INV-0210",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s39",
+      "customer": "Greyline Interiors",
+      "date": "2026-10-28",
+      "amount": 1521,
+      "paid": true
+    },
+    {
+      "id": "INV-0211",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Northwind Offices",
+      "date": "2026-10-19",
+      "amount": 6106,
+      "paid": false
+    },
+    {
+      "id": "INV-0212",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Cedar Homes",
+      "date": "2026-10-13",
+      "amount": 2119,
+      "paid": false
+    },
+    {
+      "id": "INV-0213",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s29",
+      "customer": "Northwind Offices",
+      "date": "2026-10-10",
+      "amount": 784,
+      "paid": false
+    },
+    {
+      "id": "INV-0214",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Blue Door Studio",
+      "date": "2026-10-27",
+      "amount": 1386,
+      "paid": true
+    },
+    {
+      "id": "INV-0215",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Kestrel Fitouts",
+      "date": "2026-10-13",
+      "amount": 1719,
+      "paid": true
+    },
+    {
+      "id": "INV-0216",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Halcyon Villas",
+      "date": "2026-10-25",
+      "amount": 1536,
+      "paid": false
+    },
+    {
+      "id": "INV-0217",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Halcyon Villas",
+      "date": "2026-10-24",
+      "amount": 4456,
+      "paid": false
+    },
+    {
+      "id": "INV-0218",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s28",
+      "customer": "Arbor Builders",
+      "date": "2026-10-06",
+      "amount": 3220,
+      "paid": true
+    },
+    {
+      "id": "INV-0219",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s29",
+      "customer": "Northwind Offices",
+      "date": "2026-10-25",
+      "amount": 6888,
+      "paid": true
+    },
+    {
+      "id": "INV-0220",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Arbor Builders",
+      "date": "2026-10-23",
+      "amount": 1878,
+      "paid": true
+    },
+    {
+      "id": "INV-0221",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Greyline Interiors",
+      "date": "2026-10-01",
+      "amount": 539,
+      "paid": true
+    },
+    {
+      "id": "INV-0222",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s29",
+      "customer": "Oakmont Developments",
+      "date": "2026-10-12",
+      "amount": 5149,
+      "paid": true
+    },
+    {
+      "id": "INV-0223",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Brightwater Clinic",
+      "date": "2026-10-01",
+      "amount": 4042,
+      "paid": true
+    },
+    {
+      "id": "INV-0224",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Cedar Homes",
+      "date": "2026-10-19",
+      "amount": 1707,
+      "paid": false
+    },
+    {
+      "id": "INV-0225",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Blue Door Studio",
+      "date": "2026-10-14",
+      "amount": 2034,
+      "paid": false
+    },
+    {
+      "id": "INV-0226",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s28",
+      "customer": "Oakmont Developments",
+      "date": "2026-10-28",
+      "amount": 4415,
+      "paid": true
+    },
+    {
+      "id": "INV-0227",
+      "companyId": "fen",
+      "branchId": "northgate",
+      "salespersonId": "s29",
+      "customer": "Blue Door Studio",
+      "date": "2026-10-05",
+      "amount": 4072,
+      "paid": true
+    },
+    {
+      "id": "INV-0228",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Arbor Builders",
+      "date": "2026-11-27",
+      "amount": 1551,
+      "paid": false
+    },
+    {
+      "id": "INV-0229",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Juniper Hotels",
+      "date": "2026-11-01",
+      "amount": 4738,
+      "paid": false
+    },
+    {
+      "id": "INV-0230",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Cedar Homes",
+      "date": "2026-11-11",
+      "amount": 928,
+      "paid": true
+    },
+    {
+      "id": "INV-0231",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Northwind Offices",
+      "date": "2026-11-24",
+      "amount": 4145,
+      "paid": false
+    },
+    {
+      "id": "INV-0232",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Kestrel Fitouts",
+      "date": "2026-11-03",
+      "amount": 2194,
+      "paid": true
+    },
+    {
+      "id": "INV-0233",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Cedar Homes",
+      "date": "2026-11-10",
+      "amount": 2295,
+      "paid": true
+    },
+    {
+      "id": "INV-0234",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s07",
+      "customer": "Arbor Builders",
+      "date": "2026-11-18",
+      "amount": 3354,
+      "paid": true
+    },
+    {
+      "id": "INV-0235",
+      "companyId": "fen",
+      "branchId": "westfield",
+      "salespersonId": "s40",
+      "customer": "Brightwater Clinic",
+      "date": "2026-11-24",
+      "amount": 5846,
+      "paid": false
+    },
+    {
+      "id": "INV-0236",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Northwind Offices",
+      "date": "2026-11-16",
+      "amount": 1574,
+      "paid": true
+    },
+    {
+      "id": "INV-0237",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Brightwater Clinic",
+      "date": "2026-11-25",
+      "amount": 2475,
+      "paid": true
+    },
+    {
+      "id": "INV-0238",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Juniper Hotels",
+      "date": "2026-11-03",
+      "amount": 3648,
+      "paid": false
+    },
+    {
+      "id": "INV-0239",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Ferris & Lowe",
+      "date": "2026-11-02",
+      "amount": 1325,
+      "paid": true
+    },
+    {
+      "id": "INV-0240",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Blue Door Studio",
+      "date": "2026-11-07",
+      "amount": 1897,
+      "paid": false
+    },
+    {
+      "id": "INV-0241",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s28",
+      "customer": "Oakmont Developments",
+      "date": "2026-11-19",
+      "amount": 1325,
+      "paid": true
+    },
+    {
+      "id": "INV-0242",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Juniper Hotels",
+      "date": "2026-11-07",
+      "amount": 3223,
+      "paid": true
+    },
+    {
+      "id": "INV-0243",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Halcyon Villas",
+      "date": "2026-11-07",
+      "amount": 1759,
+      "paid": false
+    },
+    {
+      "id": "INV-0244",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Cedar Homes",
+      "date": "2026-11-05",
+      "amount": 938,
+      "paid": true
+    },
+    {
+      "id": "INV-0245",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s38",
+      "customer": "Ferris & Lowe",
+      "date": "2026-11-14",
+      "amount": 4000,
+      "paid": false
+    },
+    {
+      "id": "INV-0246",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Brightwater Clinic",
+      "date": "2026-11-07",
+      "amount": 4854,
+      "paid": false
+    },
+    {
+      "id": "INV-0247",
+      "companyId": "lark",
+      "branchId": "oldtown",
+      "salespersonId": "s37",
+      "customer": "Halcyon Villas",
+      "date": "2026-11-13",
+      "amount": 1842,
+      "paid": false
+    },
+    {
+      "id": "INV-0248",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s11",
+      "customer": "Halcyon Villas",
+      "date": "2026-11-04",
+      "amount": 2281,
+      "paid": true
+    },
+    {
+      "id": "INV-0249",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s18",
+      "customer": "Kestrel Fitouts",
+      "date": "2026-11-10",
+      "amount": 1809,
+      "paid": true
+    },
+    {
+      "id": "INV-0250",
+      "companyId": "lark",
+      "branchId": "riverside",
+      "salespersonId": "s21",
+      "customer": "Northwind Offices",
+      "date": "2026-11-25",
+      "amount": 4846,
+      "paid": false
+    },
+    {
+      "id": "INV-0251",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s38",
+      "customer": "Ferris & Lowe",
+      "date": "2026-11-22",
+      "amount": 3346,
+      "paid": true
+    },
+    {
+      "id": "INV-0252",
+      "companyId": "lark",
+      "branchId": "harbour",
+      "salespersonId": "s38",
+      "customer": "Halcyon Villas",
+      "date": "2026-11-24",
+      "amount": 3061,
+      "paid": false
+    }
+  ],
+  "attendance": [
+    {
+      "staffId": "s01",
+      "status": "leave",
+      "checkIn": null
+    },
+    {
+      "staffId": "s02",
+      "status": "present",
+      "checkIn": "08:44"
+    },
+    {
+      "staffId": "s03",
+      "status": "present",
+      "checkIn": "09:33"
+    },
+    {
+      "staffId": "s04",
+      "status": "present",
+      "checkIn": "08:30"
+    },
+    {
+      "staffId": "s05",
+      "status": "present",
+      "checkIn": "08:34"
+    },
+    {
+      "staffId": "s06",
+      "status": "leave",
+      "checkIn": null
+    },
+    {
+      "staffId": "s07",
+      "status": "present",
+      "checkIn": "08:58"
+    },
+    {
+      "staffId": "s08",
+      "status": "present",
+      "checkIn": "08:36"
+    },
+    {
+      "staffId": "s09",
+      "status": "present",
+      "checkIn": "09:23"
+    },
+    {
+      "staffId": "s10",
+      "status": "present",
+      "checkIn": "09:07"
+    },
+    {
+      "staffId": "s11",
+      "status": "present",
+      "checkIn": "09:15"
+    },
+    {
+      "staffId": "s12",
+      "status": "leave",
+      "checkIn": null
+    },
+    {
+      "staffId": "s13",
+      "status": "present",
+      "checkIn": "09:04"
+    },
+    {
+      "staffId": "s15",
+      "status": "present",
+      "checkIn": "09:06"
+    },
+    {
+      "staffId": "s16",
+      "status": "leave",
+      "checkIn": null
+    },
+    {
+      "staffId": "s17",
+      "status": "present",
+      "checkIn": "08:54"
+    },
+    {
+      "staffId": "s18",
+      "status": "present",
+      "checkIn": "09:13"
+    },
+    {
+      "staffId": "s19",
+      "status": "leave",
+      "checkIn": null
+    },
+    {
+      "staffId": "s20",
+      "status": "present",
+      "checkIn": "09:30"
+    },
+    {
+      "staffId": "s21",
+      "status": "present",
+      "checkIn": "09:28"
+    },
+    {
+      "staffId": "s22",
+      "status": "present",
+      "checkIn": "09:22"
+    },
+    {
+      "staffId": "s23",
+      "status": "present",
+      "checkIn": "08:58"
+    },
+    {
+      "staffId": "s24",
+      "status": "present",
+      "checkIn": "09:20"
+    },
+    {
+      "staffId": "s25",
+      "status": "present",
+      "checkIn": "09:04"
+    },
+    {
+      "staffId": "s26",
+      "status": "present",
+      "checkIn": "09:36"
+    },
+    {
+      "staffId": "s27",
+      "status": "present",
+      "checkIn": "09:17"
+    },
+    {
+      "staffId": "s28",
+      "status": "present",
+      "checkIn": "08:55"
+    },
+    {
+      "staffId": "s29",
+      "status": "present",
+      "checkIn": "09:24"
+    },
+    {
+      "staffId": "s30",
+      "status": "present",
+      "checkIn": "09:08"
+    },
+    {
+      "staffId": "s31",
+      "status": "present",
+      "checkIn": "08:34"
+    },
+    {
+      "staffId": "s32",
+      "status": "present",
+      "checkIn": "08:37"
+    },
+    {
+      "staffId": "s33",
+      "status": "leave",
+      "checkIn": null
+    },
+    {
+      "staffId": "s34",
+      "status": "present",
+      "checkIn": "09:29"
+    },
+    {
+      "staffId": "s36",
+      "status": "present",
+      "checkIn": "09:11"
+    },
+    {
+      "staffId": "s37",
+      "status": "present",
+      "checkIn": "09:30"
+    },
+    {
+      "staffId": "s38",
+      "status": "present",
+      "checkIn": "09:39"
+    },
+    {
+      "staffId": "s40",
+      "status": "leave",
+      "checkIn": null
+    }
+  ]
+}
